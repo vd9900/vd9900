@@ -3,4 +3,4 @@
 ###
 <p align="left">(❁´◡`❁) Have a good day || night ☀</p>
 ###
-⭐️ From [Vinith](https://github.com/vd9900)
+⭐️ From (https://github.com/vd9900)
